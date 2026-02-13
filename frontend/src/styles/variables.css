@@ -1,0 +1,26 @@
+:root {
+  /* Primary Colors */
+  --color-green: #A8DF8E;
+  --color-green-dark: #92D76D;
+  --color-cream: #F0FFDF;
+  --color-pink-light: #FFD8DF;
+  --color-pink: #FFAAB8;
+  --color-pink-pale: #FFE4ED;
+
+  /* Text Colors */
+  --color-text-primary: #2d3436;
+  --color-text-secondary: #7a8a87;
+  --color-text-light: #94a3b8;
+
+  /* Background Colors */
+  --color-bg-gradient-start: #A8DF8E;
+  --color-bg-gradient-end: #F0FFDF;
+
+  /* Border Colors */
+  --color-border-pink: #FFD8DF;
+  --color-border-pink-dark: #FFAAB8;
+
+  /* Shadow Colors */
+  --color-shadow-green: rgba(168, 223, 142, 0.2);
+  --color-shadow-pink: rgba(255, 170, 184, 0.3);
+}
